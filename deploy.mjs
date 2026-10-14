@@ -16,17 +16,9 @@ async function run() {
         const currentFolder = await client.pwd();
         console.log("Diretório inicial do FTP:", currentFolder);
         
-        // 1. Limpar tudo no diretório atual (que é o diretório raiz apontado pela conta FTP)
-        console.log("Limpando diretório atual...");
-        const items = await client.list();
-        for (const item of items) {
-            if (item.name === "." || item.name === "..") continue;
-            if (item.isDirectory) {
-                await client.removeDir(item.name);
-            } else {
-                await client.remove(item.name);
-            }
-        }
+        // 1. Limpar tudo no diretório atual recursivamente
+        console.log("Limpando diretório atual de forma recursiva...");
+        await client.clearWorkingDir();
         console.log("Diretório limpo com sucesso.");
 
         // 2. Fazer o upload dos arquivos da pasta 'out/' diretamente no diretório atual

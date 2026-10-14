@@ -39,3 +39,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# raw customer chats and working audios
+public/chats/
+public/gsc/
+public/*.mp3
+public/*.wav
+public/*.ogg
+public/*_transcrito.txt
+scripts/
+
+_private_assets/

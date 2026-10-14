@@ -1,4 +1,4 @@
-import { MetadataRoute } from "next";
+﻿import { MetadataRoute } from "next";
 
 export const dynamic = 'force-static';
 
@@ -9,14 +9,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "",
     "/sobre",
     "/servicos",
+    "/estetica-automotiva",
     "/portfolio",
     "/contato",
     "/angel-eyes",
     "/instalacao-de-drl",
     "/mascara-negra",
     "/restauracao-de-farol",
+    "/troca-de-lente-de-farol",
     "/conserto-drl-amarelado",
+    "/conserto-drl-amarelado/audi",
+    "/projetor-biled",
     "/projetor-bi-led",
+    "/projetor-bi-led/pajero-full",
+    "/vm-headlights",
+    "/projetor-bi-led/palhoca",
   ];
 
   return routes.map((route) => ({

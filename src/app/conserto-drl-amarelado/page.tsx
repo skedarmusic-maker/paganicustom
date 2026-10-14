@@ -115,8 +115,13 @@ export default function DRLAmareladoPage() {
                 <li className="flex items-start pb-6 border-b border-white/5">
                   <span className="text-primary font-heading font-bold text-xl mr-4">01.</span>
                   <div>
-                    <h4 className="text-white font-bold uppercase tracking-wider">Linha Audi</h4>
-                    <p className="text-white/60 text-sm mt-1">A3, Q3, Q5, entre outros (Ocorrência altíssima nos faróis originais Xenon e LED).</p>
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                      <h4 className="text-white font-bold uppercase tracking-wider">Linha Audi (Q3, A3, A4, A5, Q5)</h4>
+                      <Link href="/conserto-drl-amarelado/audi" className="text-xs text-primary hover:text-white font-bold uppercase tracking-wider inline-flex items-center">
+                        Ver Página Especialista Audi →
+                      </Link>
+                    </div>
+                    <p className="text-white/60 text-sm mt-1">Ocorrência crônica nos faróis originais de Audi Q3, A3 e A4. Realizamos a troca cirúrgica do acrílico interno original em até 10x sem juros.</p>
                   </div>
                 </li>
                 <li className="flex items-start pb-6 border-b border-white/5">
@@ -147,16 +152,14 @@ export default function DRLAmareladoPage() {
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             
-            {/* Imagem do Galpão / Trabalho Real */}
-            <div className="relative h-[400px] lg:h-[550px] w-full bg-zinc-900 border border-white/10 grayscale hover:grayscale-0 transition-all duration-700 overflow-hidden">
+            <div className="relative w-full aspect-[4/3] bg-black border border-white/10 overflow-hidden flex items-center justify-center">
               <Image 
-                src="/images/Logo_on_wall_and_uniform_202605122312.jpeg"
-                alt="Galpão e Oficina Pagani Custom Floripa"
+                src="/images/new page/drl.jpg"
+                alt="Recuperação ótica de DRL amarelado de farol de veículo premium"
                 fill
-                className="object-cover"
+                className="object-contain"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
-              <div className="absolute bottom-6 left-6 bg-black/80 px-4 py-2 border-l-2 border-primary backdrop-blur-sm">
+              <div className="absolute bottom-6 left-6 bg-black/85 px-4 py-2 border-l-2 border-primary backdrop-blur-sm z-20">
                 <p className="text-xs uppercase tracking-widest font-heading font-bold text-white">Laboratório de Iluminação · Pagani Custom</p>
               </div>
             </div>
@@ -206,7 +209,7 @@ export default function DRLAmareladoPage() {
           </p>
           <div className="pt-4">
             <Link 
-              href="/projetor-bi-led/" 
+              href="/projetor-biled/" 
               className="text-white hover:text-primary transition-colors font-heading font-bold uppercase tracking-wider text-sm border-b border-white hover:border-primary pb-2"
             >
               Conheça nossos Projetores Bi-LED →

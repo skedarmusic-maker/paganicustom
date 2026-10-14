@@ -1,14 +1,32 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
 
 export const metadata: Metadata = {
   title: 'Serviços & Especialidades | Pagani Custom Floripa',
-  description: 'Conheça nosso catálogo completo de customização automotiva em Florianópolis. Bi-LED, Máscara Negra, Restauração de Faróis, DRL e Angel Eyes.',
+  description: 'Conheça nosso catálogo completo de customização, iluminação e estética automotiva em Florianópolis. Bi-LED, Troca de Lentes, Vitrificação, Polimento, Higienização, Máscara Negra e DRL.',
 };
 
 export default function ServicosPage() {
   const specializedServices = [
+    {
+      title: "Troca de Lente & Conserto de Farol",
+      desc: "Substituição de lentes trincadas e craqueladas por novas em policarbonato, solda plástica de carcaça e vedação contra infiltração.",
+      link: "/troca-de-lente-de-farol",
+      image: "/images/rest farol/restauracao de farol2.jpeg"
+    },
+    {
+      title: "Estética Automotiva & Lavação",
+      desc: "Limpeza premium detalhada (R$ 200), Polimento comercial, Higienização com Ozônio e Vitrificação de pintura VX45.",
+      link: "/estetica-automotiva",
+      image: "/images/Lavagem/res/WhatsApp Image 2026-08-22 at 17.48.03.jpeg"
+    },
+    {
+      title: "Lâmpadas LED VM Headlights",
+      desc: "Revenda exclusiva oficial em Florianópolis. Linhas Platinum (Entrada R$ 300), Ultra (Plug & Play), Gold e Quantum com lúmens reais e até 2 anos de garantia.",
+      link: "/vm-headlights",
+      image: "/images/LED PARCEIROS PAGINA/WhatsApp Image 2026-08-03 at 10.38.14.jpeg"
+    },
     {
       title: "Proteção de Farol",
       desc: "Aplicação de película PPF premium para proteção absoluta contra impactos de pedras, riscos e amarelecimento precoce.",
@@ -17,7 +35,7 @@ export default function ServicosPage() {
     },
     {
       title: "Restauração de Faróis",
-      desc: "Devolução da transparência original do policarbonato com proteção UV e vitrificação de longa duração.",
+      desc: "Devolução da transparência original do policarbonato com vapor de polímero e proteção UV de longa duração.",
       link: "/restauracao-de-farol",
       image: "/images/rest farol/restauracao de farol.jpeg"
     },
@@ -31,18 +49,18 @@ export default function ServicosPage() {
       title: "Instalação de DRL",
       desc: "Luz de rodagem diurna em LED com seta sequencial/Dual Color. Mais segurança diurna e estética Premium.",
       link: "/instalacao-de-drl",
-      image: "/images/drl.jpeg" // Updated with project image
+      image: "/images/drl.jpeg"
     },
     {
       title: "Angel Eyes (Halo)",
       desc: "Anéis luminosos de LED Crystal/RGB inspirados nas montadoras alemãs para uma assinatura luminosa exclusiva.",
       link: "/angel-eyes",
-      image: "/images/angels.jpg" // Updated with project image
+      image: "/images/angels.jpg"
     },
     {
       title: "Conserto de DRL Amarelado",
       desc: "Recuperação especializada do DRL de Audi, VW, BMW e outros. Substituição de chips de LED e condutor acrílico.",
-      link: "/conserto-drl-amarelado-audi-vw",
+      link: "/conserto-drl-amarelado",
       image: "/images/drl.jpeg"
     }
   ];
@@ -101,7 +119,7 @@ export default function ServicosPage() {
               href={service.link}
               className="group relative overflow-hidden flex flex-col min-h-[420px] border border-white/10 hover:border-primary/50 transition-all duration-500"
             >
-              {/* Full-bleed image — fills entire card */}
+              {/* Full-bleed image */}
               <div className="absolute inset-0">
                 {service.image ? (
                   <Image 
@@ -115,13 +133,13 @@ export default function ServicosPage() {
                 )}
               </div>
 
-              {/* Gradient overlay bottom-to-top so text is always readable */}
+              {/* Gradient overlay */}
               <div className="absolute inset-0 bg-gradient-to-t from-black via-black/70 to-black/10 z-10" />
 
               {/* Yellow scan line on hover */}
               <div className="absolute top-0 left-0 w-full h-[2px] bg-primary shadow-[0_0_10px_#f5e720] -translate-y-full group-hover:translate-y-[100%] transition-transform duration-[1200ms] ease-in-out z-20" />
 
-              {/* Text content — floating over the image at the bottom */}
+              {/* Text content */}
               <div className="relative z-20 mt-auto p-8">
                 <h3 className="text-2xl font-heading font-bold text-white uppercase tracking-wide mb-3 transition-colors group-hover:text-primary">
                   {service.title}
@@ -145,7 +163,7 @@ export default function ServicosPage() {
           <div className="absolute top-0 right-1/2 translate-x-1/2 w-1/2 h-1 bg-gradient-to-r from-transparent via-primary/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-1000"></div>
           <h2 className="text-2xl font-heading font-bold text-white uppercase tracking-widest mb-4">Transforme seu Veículo</h2>
           <p className="text-white/80 font-light max-w-2xl mx-auto">
-            Referência em iluminação premium e customização ótica em Florianópolis. Seu projeto executado com precisão e materiais de elite.
+            Referência em iluminação premium, retrofit ótico e estética automotiva em Florianópolis. Seu projeto executado com precisão e materiais de elite.
           </p>
           <div className="mt-8">
             <Link href="/contato" className="inline-block text-primary hover:text-white uppercase tracking-widest text-sm font-bold border-b border-primary/30 pb-1 transition-colors font-heading">

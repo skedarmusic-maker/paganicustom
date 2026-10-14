@@ -1,25 +1,16 @@
-import type { Metadata } from 'next';
+'use client';
+
+import { useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-
-export const metadata: Metadata = {
-  title: 'Instalação de Projetor Bi-LED em Florianópolis | Pagani Custom Floripa',
-  description: 'Farol fraco e sem foco? Descubra como deixar o farol do seu carro mais forte com a instalação de Projetores Bi-LED em Florianópolis. Muito superior às lâmpadas de LED comuns.',
-  keywords: [
-    'projetor biled', 
-    'instalacao projetor biled', 
-    'farol fraco solucao', 
-    'melhorar farol carro', 
-    'projetor led farol', 
-    'iluminação automotiva florianopolis', 
-    'pagani custom floripa'
-  ],
-};
 
 export default function ProjetorBiLEDUpgradePage() {
   const whatsappNumber = "554832495596";
   const whatsappMsg = encodeURIComponent("Quero melhorar a iluminação do meu carro com Projetor Bi-LED. Como funciona?");
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${whatsappMsg}`;
+
+  // Estado para controlar qual farol está aceso
+  const [isHighBeam, setIsHighBeam] = useState(false);
 
   return (
     <article className="bg-[#030303] min-h-screen font-sans text-white/90 overflow-hidden">
@@ -34,16 +25,70 @@ export default function ProjetorBiLEDUpgradePage() {
           </div>
         </div>
 
-        {/* Imagem de Fundo/Lateral */}
+        {/* Chave de Farol Estilo VW Interativa */}
+        <div className="absolute top-4 left-4 md:left-12 z-30 hidden md:flex flex-col items-start bg-black/60 backdrop-blur-md p-4 border border-white/10 rounded-lg max-w-[240px]">
+          <span className="text-[10px] uppercase tracking-widest font-heading font-bold text-white/60 mb-3 block">
+            INTERRUPTOR DE FAROL
+          </span>
+          <div className="flex items-center space-x-4">
+            {/* Knob Rotativo Estilo VW */}
+            <button
+              onMouseEnter={() => setIsHighBeam(true)}
+              onMouseLeave={() => setIsHighBeam(false)}
+              onTouchStart={() => setIsHighBeam(true)}
+              onTouchEnd={() => setIsHighBeam(false)}
+              className="relative w-16 h-16 rounded-full bg-zinc-900 border-4 border-zinc-700 shadow-inner flex items-center justify-center focus:outline-none transition-transform duration-300 group"
+              style={{
+                transform: isHighBeam ? 'rotate(90deg)' : 'rotate(0deg)',
+              }}
+              aria-label="Chave de farol"
+            >
+              {/* Entalhe Central do Knob */}
+              <div className="w-2 h-10 bg-zinc-400 rounded-full relative">
+                {/* Indicador Vermelho de VW */}
+                <div className="absolute top-1 left-1/2 -translate-x-1/2 w-1.5 h-1.5 bg-red-600 rounded-full"></div>
+              </div>
+            </button>
+            
+            <div className="flex flex-col">
+              <span className={`text-xs font-bold uppercase transition-colors ${!isHighBeam ? 'text-primary' : 'text-white/40'}`}>
+                Farol Fraco
+              </span>
+              <span className={`text-xs font-bold uppercase transition-colors ${isHighBeam ? 'text-primary' : 'text-white/40'}`}>
+                Projetor Bi-LED
+              </span>
+            </div>
+          </div>
+          <span className="text-[9px] text-white/40 mt-3">
+            Passe o mouse ou segure o botão para acender o Bi-LED
+          </span>
+        </div>
+
+        {/* Imagem de Fundo/Lateral Alternada */}
         <div className="absolute top-24 left-0 w-[80vw] lg:w-[45vw] h-[70vh] z-10 hidden md:block">
-          <div className="relative w-full h-full shadow-[0_0_80px_rgba(0,0,0,0.95)]">
-            <Image 
-              src="/images/projetorbiled.jpeg" 
-              alt="Instalação de Projetor Bi-LED de alta performance na Pagani Custom" 
-              fill 
-              className="object-cover border-r border-b border-primary/20 grayscale hover:grayscale-0 transition-all duration-700"
-              priority
-            />
+          <div className="relative w-full h-full shadow-[0_0_80px_rgba(0,0,0,0.95)] overflow-hidden">
+            {/* Foto Antes (Farol Ruim) */}
+            <div className={`absolute inset-0 transition-opacity duration-500 ${isHighBeam ? 'opacity-0' : 'opacity-100'}`}>
+              <Image 
+                src="/images/new page/Imagem_com_pouca_iluminação_202606031101.jpeg" 
+                alt="Farol fraco original sem foco" 
+                fill 
+                className="object-cover border-r border-b border-white/10 grayscale hover:grayscale-0 transition-all duration-700"
+                priority
+              />
+            </div>
+
+            {/* Foto Depois (Farol Bom Bi-LED) */}
+            <div className={`absolute inset-0 transition-opacity duration-500 ${isHighBeam ? 'opacity-100' : 'opacity-0'}`}>
+              <Image 
+                src="/images/new page/farol2_alto_202606031102.jpeg" 
+                alt="Upgrade e projeção perfeita com Projetor Bi-LED Pagani Custom" 
+                fill 
+                className="object-cover border-r border-b border-primary/20 grayscale hover:grayscale-0 transition-all duration-700"
+                priority
+              />
+            </div>
+
             <div className="absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-[#030303]"></div>
             <div className="absolute inset-0 bg-gradient-to-t from-[#030303] via-transparent to-transparent"></div>
           </div>
@@ -64,6 +109,38 @@ export default function ProjetorBiLEDUpgradePage() {
               para Iluminação Automotiva.
             </h1>
             
+            {/* Box Mobile de Comparação */}
+            <div className="block md:hidden mb-8 p-4 bg-zinc-950/90 border border-white/10 rounded-lg">
+              <span className="text-[10px] text-primary font-bold uppercase tracking-wider block mb-2">Toque e Compare a Iluminação</span>
+              <div className="relative h-[220px] w-full overflow-hidden rounded mb-4">
+                <div className={`absolute inset-0 transition-opacity duration-300 ${isHighBeam ? 'opacity-0' : 'opacity-100'}`}>
+                  <Image 
+                    src="/images/new page/Imagem_com_pouca_iluminação_202606031101.jpeg" 
+                    alt="Farol fraco original sem foco" 
+                    fill 
+                    className="object-cover"
+                  />
+                  <div className="absolute bottom-2 left-2 bg-black/80 px-2 py-1 text-[10px] uppercase font-bold">Farol Ruim</div>
+                </div>
+                <div className={`absolute inset-0 transition-opacity duration-300 ${isHighBeam ? 'opacity-100' : 'opacity-0'}`}>
+                  <Image 
+                    src="/images/new page/farol2_alto_202606031102.jpeg" 
+                    alt="Upgrade Bi-LED" 
+                    fill 
+                    className="object-cover"
+                  />
+                  <div className="absolute bottom-2 left-2 bg-primary text-black px-2 py-1 text-[10px] uppercase font-bold">Projetor Bi-LED</div>
+                </div>
+              </div>
+              <button 
+                onTouchStart={() => setIsHighBeam(true)}
+                onTouchEnd={() => setIsHighBeam(false)}
+                className="w-full py-3 bg-zinc-900 border border-white/20 active:bg-primary active:text-black font-bold uppercase tracking-wider text-xs rounded transition-colors"
+              >
+                Pressione para ver com Bi-LED
+              </button>
+            </div>
+
             <p className="text-lg md:text-xl font-light leading-relaxed text-white/80 border-l-4 md:border-l-0 md:border-r-4 border-primary pl-6 md:pl-0 md:pr-6 md:ml-auto max-w-xl">
               Você já se pegou pesquisando &quot;como deixar meu farol mais forte&quot; ou &quot;solução para farol fraco&quot; depois de pegar a estrada à noite e não enxergar nada? Se você apenas colocar uma lâmpada de LED super forte no seu farol original, a luz vai espalhar, ofuscar quem vem no sentido contrário e você continuará sem enxergar o chão. A solução profissional para isso chama-se <strong>Projetor Bi-LED</strong>.
             </p>
@@ -195,22 +272,41 @@ export default function ProjetorBiLEDUpgradePage() {
         </div>
       </section>
 
-      {/* 3.5 CROSS-SELLING: CONSERTO DRL AMARELADO AUDI/VW */}
+      {/* 3.5 CROSS-SELLING: SOLUÇÕES ESPECÍFICAS & PARCERIAS (LINK JUICE) */}
       <section className="py-20 px-4 sm:px-6 lg:px-12 bg-[#080808] border-t border-b border-white/5 text-center flex flex-col items-center justify-center">
-        <div className="max-w-4xl mx-auto space-y-6">
-          <span className="text-primary font-heading font-bold uppercase tracking-widest text-xs">Estética e Valorização</span>
+        <div className="max-w-5xl mx-auto space-y-8">
+          <span className="text-primary font-heading font-bold uppercase tracking-widest text-xs">Projetos Específicos &amp; Tecnologia de Iluminação</span>
+          
           <h3 className="text-2xl md:text-3xl font-heading font-black uppercase text-white tracking-tight leading-tight">
-            O DRL em LED do seu Audi, VW ou BMW está amarelado, fraco ou apagado?
+            Procurando a solução para modelos específicos ou Lâmpadas LED de Alta Performance?
           </h3>
-          <p className="text-white/60 font-light max-w-2xl mx-auto text-base">
-            Somos especialistas no conserto do DRL amarelado de veículos premium. Aproveite o retrofit de iluminação para corrigir esse defeito crônico estético.
-          </p>
-          <div className="pt-4">
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4 text-left">
             <Link 
-              href="/conserto-drl-amarelado/" 
-              className="text-white hover:text-primary transition-colors font-heading font-bold uppercase tracking-wider text-sm border-b border-white hover:border-primary pb-2"
+              href="/projetor-bi-led/pajero-full" 
+              className="bg-black/60 border border-white/10 p-6 rounded-xl hover:border-primary transition-all group"
             >
-              Conheça nosso Serviço de Recuperação de DRL →
+              <span className="text-primary text-xs font-bold uppercase tracking-wider block mb-2">SUV &amp; Off-Road</span>
+              <h4 className="text-lg font-bold text-white uppercase group-hover:text-primary transition-colors">Farol Fraco Pajero Full →</h4>
+              <p className="text-xs text-white/60 mt-2 font-light">Solução definitiva para o projetor original queimado por dentro da Pajero Full.</p>
+            </Link>
+
+            <Link 
+              href="/vm-headlights" 
+              className="bg-black/60 border border-white/10 p-6 rounded-xl hover:border-primary transition-all group"
+            >
+              <span className="text-primary text-xs font-bold uppercase tracking-wider block mb-2">Revenda Oficial</span>
+              <h4 className="text-lg font-bold text-white uppercase group-hover:text-primary transition-colors">Lâmpadas LED VM Headlights →</h4>
+              <p className="text-xs text-white/60 mt-2 font-light">Lâmpadas com Lúmens Reais, 2 Anos de Garantia e modelos 100% Plug &amp; Play.</p>
+            </Link>
+
+            <Link 
+              href="/conserto-drl-amarelado" 
+              className="bg-black/60 border border-white/10 p-6 rounded-xl hover:border-primary transition-all group"
+            >
+              <span className="text-primary text-xs font-bold uppercase tracking-wider block mb-2">Linha Premium</span>
+              <h4 className="text-lg font-bold text-white uppercase group-hover:text-primary transition-colors">Conserto de DRL Amarelado →</h4>
+              <p className="text-xs text-white/60 mt-2 font-light">Recuperação de DRL amarelado de Audi, VW, BMW com LEDs de alta potência.</p>
             </Link>
           </div>
         </div>
