@@ -3,6 +3,9 @@ import Image from 'next/image';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: 'https://paganicustomfloripa.com.br/projetor-bi-led/palhoca/',
+  },
   title: 'Projetor Bi-LED & Retrofit de Faróis em Palhoça SC | Pagani Custom',
   description: 'Especialista em iluminação automotiva e retrofit de faróis para motoristas de Palhoça, Pedra Branca e Pagani. Projetor Bi-LED, Lâmpadas LED VM e Conserto de DRL com atendimento rápido em Florianópolis.',
   keywords: [

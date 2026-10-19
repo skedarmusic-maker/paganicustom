@@ -61,7 +61,7 @@ export default function Services() {
                  Garantimos um corte de luz milimétrico, potência luminosa massiva e visual premium que domina as ruas com segurança e estilo absolutos.
                </p>
                
-               <a href="/projetor-biled" className="inline-flex max-w-max items-center justify-center font-heading font-bold text-sm tracking-widest uppercase text-black bg-primary px-8 py-4 hover:bg-white hover:text-black transition-all duration-300">
+               <a href="/projetor-biled/" className="inline-flex max-w-max items-center justify-center font-heading font-bold text-sm tracking-widest uppercase text-black bg-primary px-8 py-4 hover:bg-white hover:text-black transition-all duration-300">
                  Ver Projeto Bi-LED
                </a>
             </div>

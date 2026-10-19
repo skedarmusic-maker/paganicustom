@@ -3,9 +3,9 @@ export default function LocalBusinessSchema() {
     "@context": "https://schema.org",
     "@type": "AutoRepair",
     "name": "Pagani Custom Floripa",
-    "image": "https://paganicustom.com.br/images/logo.png",
-    "@id": "https://paganicustom.com.br",
-    "url": "https://paganicustom.com.br",
+    "image": "https://paganicustomfloripa.com.br/images/logo.png",
+    "@id": "https://paganicustomfloripa.com.br",
+    "url": "https://paganicustomfloripa.com.br",
     "telephone": "+554832495596",
     "priceRange": "$$",
     "address": {
@@ -22,7 +22,7 @@ export default function LocalBusinessSchema() {
       "longitude": -48.5166121
     },
     "aggregateRating": {
-      "@id": "https://paganicustom.com.br/#rating",
+      "@id": "https://paganicustomfloripa.com.br/#rating",
       "@type": "AggregateRating",
       "ratingValue": "5",
       "reviewCount": "40",

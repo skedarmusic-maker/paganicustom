@@ -3,6 +3,9 @@ import Image from 'next/image';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: 'https://paganicustomfloripa.com.br/mascara-negra/',
+  },
   title: 'Máscara Negra em Florianópolis | Pintura Interna de Faróis',
   description: 'Personalize seu carro com Máscara Negra profissional em Florianópolis. Pintura interna com resistência térmica e vedação garantida. Veja as fotos!',
 };
@@ -200,7 +203,7 @@ export default function MascaraNegraPage() {
         </p>
 
         <Link 
-          href="/contato" 
+          href="/contato/" 
           className="group relative inline-flex items-center justify-center px-12 py-5 bg-transparent overflow-hidden border-2 border-primary text-primary hover:text-black transition-colors duration-500 font-heading font-bold uppercase tracking-[0.2em] text-sm shadow-[0_0_20px_rgba(245,231,32,0.1)] hover:shadow-[0_0_40px_rgba(245,231,32,0.5)]"
         >
           <span className="absolute inset-0 w-full h-full -translate-x-full bg-primary group-hover:translate-x-0 transition-transform duration-500 ease-in-out z-0"></span>

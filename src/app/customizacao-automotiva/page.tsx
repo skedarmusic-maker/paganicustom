@@ -3,6 +3,9 @@ import Link from 'next/link';
 import Image from 'next/image';
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: 'https://paganicustomfloripa.com.br/customizacao-automotiva/',
+  },
   title: 'Customização Automotiva Perto de Mim | Pagani Custom Floripa',
   description: 'Procurando customização automotiva em Florianópolis? A Pagani Custom é o estúdio de alto padrão referência em iluminação, Bi-LED e estética ótica.',
 };

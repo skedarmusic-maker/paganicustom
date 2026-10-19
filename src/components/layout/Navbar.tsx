@@ -9,12 +9,12 @@ export default function Navbar() {
 
   const navLinks = [
     { href: "/", label: "Início" },
-    { href: "/sobre", label: "A Empresa" },
-    { href: "/servicos", label: "Serviços" },
-    { href: "/estetica-automotiva", label: "Estética" },
-    { href: "/vm-headlights", label: "Lâmpadas LED" },
-    { href: "/portfolio", label: "Portfólio" },
-    { href: "/contato", label: "Contato" },
+    { href: "/sobre/", label: "A Empresa" },
+    { href: "/servicos/", label: "Serviços" },
+    { href: "/estetica-automotiva/", label: "Estética" },
+    { href: "/vm-headlights/", label: "Lâmpadas LED" },
+    { href: "/portfolio/", label: "Portfólio" },
+    { href: "/contato/", label: "Contato" },
   ];
 
   return (

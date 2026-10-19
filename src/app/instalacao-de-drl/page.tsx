@@ -3,6 +3,9 @@ import Link from 'next/link';
 import Image from 'next/image';
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: 'https://paganicustomfloripa.com.br/instalacao-de-drl/',
+  },
   title: 'Instalação de DRL em Florianópolis | Luz Diurna e Seta Sequencial',
   description: 'Instale DRL no seu carro em Florianópolis. Mais segurança em rodovias e um visual moderno com LED Dual Color e seta sequencial. Solicite orçamento!',
 };
@@ -184,7 +187,7 @@ export default function DrlPage() {
         </p>
 
         <Link 
-          href="/contato" 
+          href="/contato/" 
           className="group relative inline-flex items-center justify-center px-10 py-5 font-heading font-bold uppercase tracking-[0.2em] text-black bg-white hover:bg-primary transition-colors duration-300"
         >
           Transformar Iluminação Diurna

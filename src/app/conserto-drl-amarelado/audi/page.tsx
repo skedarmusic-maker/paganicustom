@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     'pagani custom floripa drl audi'
   ],
   alternates: {
-    canonical: 'https://paganicustomfloripa.com.br/conserto-drl-amarelado/audi',
+    canonical: 'https://paganicustomfloripa.com.br/conserto-drl-amarelado/audi/',
   },
   openGraph: {
     title: 'Conserto de DRL Amarelado Audi em Florianópolis | Pagani Custom Floripa',

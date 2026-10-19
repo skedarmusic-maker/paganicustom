@@ -60,7 +60,7 @@ export default function Hero() {
 
           <div className="flex flex-col sm:flex-row gap-4 pt-2">
             <a
-              href="/portfolio"
+              href="/portfolio/"
               className="bg-primary text-black font-heading font-bold text-sm tracking-widest uppercase px-8 py-4 text-center hover:bg-white transition-colors duration-300 transform -skew-x-12 group"
             >
               <span className="block skew-x-12 group-hover:scale-105 transition-transform">Ver Projetos</span>

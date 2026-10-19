@@ -1,4 +1,4 @@
-﻿import { MetadataRoute } from "next";
+import { MetadataRoute } from "next";
 
 export const dynamic = 'force-static';
 
@@ -12,24 +12,26 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/estetica-automotiva",
     "/portfolio",
     "/contato",
-    "/angel-eyes",
-    "/instalacao-de-drl",
-    "/mascara-negra",
+    "/customizacao-automotiva",
+    "/iluminacao-automotiva",
     "/restauracao-de-farol",
     "/troca-de-lente-de-farol",
+    "/protecao-de-farol",
+    "/mascara-negra",
+    "/instalacao-de-drl",
+    "/angel-eyes",
     "/conserto-drl-amarelado",
     "/conserto-drl-amarelado/audi",
     "/projetor-biled",
-    "/projetor-bi-led",
     "/projetor-bi-led/pajero-full",
-    "/vm-headlights",
     "/projetor-bi-led/palhoca",
+    "/vm-headlights",
   ];
 
   return routes.map((route) => ({
     url: `${baseUrl}${route}/`,
     lastModified: new Date(),
     changeFrequency: "weekly",
-    priority: route === "" ? 1 : 0.8,
+    priority: route === "" ? 1.0 : 0.8,
   }));
 }

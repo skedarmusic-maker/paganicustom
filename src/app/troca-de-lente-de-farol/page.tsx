@@ -3,6 +3,9 @@ import Image from 'next/image';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: 'https://paganicustomfloripa.com.br/troca-de-lente-de-farol/',
+  },
   title: 'Troca de Lente de Farol & Conserto Estrutural em Florianópolis | Pagani Custom',
   description: 'Recupere seu farol sem gastar milhares de reais na concessionária. Troca de lentes de policarbonato com proteção UV, solda de carcaça, recuperação de suportes quebrados e vedação térmica contra infiltração em Florianópolis, São José e Palhoça.',
   keywords: [

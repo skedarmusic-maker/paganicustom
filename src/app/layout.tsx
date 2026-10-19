@@ -15,17 +15,21 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
-  title: "Pagani Custom Floripa | Customização Automotiva Premium",
-  description: "Especialistas em iluminação automotiva em Florianópolis. Restauração de faróis, aplicação de máscara negra, LEDs, Projetores Bi-LED e Estética de Faróis.",
+  metadataBase: new URL("https://paganicustomfloripa.com.br"),
+  title: "Pagani Custom Floripa | Customização Automotiva e Faróis",
+  description: "Especialistas em iluminação automotiva em Florianópolis. Restauração de faróis, aplicação de máscara negra, LEDs, Projetores Bi-LED e DRL.",
   keywords: ["customização automotiva", "Florianópolis", "Pagani Custom", "restauração de faróis", "LED automotivo", "projetor bi-led", "máscara negra"],
   authors: [{ name: "Pagani Custom" }],
   openGraph: {
     title: "Pagani Custom Floripa | Customização Premium",
     description: "Especialistas em customização automotiva em Florianópolis-SC. Qualidade premium e acabamento impecável.",
-    url: "https://paganicustom.com.br", // Replace with real URL later
+    url: "https://paganicustomfloripa.com.br/",
     siteName: "Pagani Custom Floripa",
     locale: "pt_BR",
     type: "website",
+  },
+  alternates: {
+    canonical: "https://paganicustomfloripa.com.br/",
   },
   verification: {
     google: "IRgzYgjU7ueUeEUa60nl0iSt6n1nduNMEGWjq18FmZk",

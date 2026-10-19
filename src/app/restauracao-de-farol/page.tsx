@@ -3,6 +3,9 @@ import Image from 'next/image';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: 'https://paganicustomfloripa.com.br/restauracao-de-farol/',
+  },
   title: 'Restauração de Farol em Florianópolis | Brilho e Proteção UV',
   description: 'Devolva a transparência original aos seus faróis. Restauração profissional em Florianópolis com proteção UV contra amarelamento e maresia. Agende agora!',
 };
@@ -223,7 +226,7 @@ export default function RestauracaoFarolPage() {
         </p>
 
         <Link 
-          href="/contato" 
+          href="/contato/" 
           className="group relative inline-flex z-10 items-center justify-center px-12 py-6 bg-transparent overflow-hidden border-2 border-primary text-primary hover:text-black transition-colors duration-500 font-heading font-bold uppercase tracking-[0.2em] text-lg shadow-[0_0_30px_rgba(245,231,32,0.1)] hover:shadow-[0_0_50px_rgba(245,231,32,0.5)]"
         >
           <span className="absolute inset-0 w-full h-full -translate-x-full bg-primary group-hover:translate-x-0 transition-transform duration-500 ease-in-out z-0"></span>

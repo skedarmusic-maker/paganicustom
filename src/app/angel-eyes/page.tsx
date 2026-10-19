@@ -3,6 +3,9 @@ import Link from 'next/link';
 import Image from 'next/image';
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: 'https://paganicustomfloripa.com.br/angel-eyes/',
+  },
   title: 'Angel Eyes em Florianópolis | Instalação de Halo Rings Premium',
   description: 'Transforme o visual do seu carro com Angel Eyes em Florianópolis. Instalação profissional, tecnologia LED Crystal e RGB. Acabamento de elite e vedação total!',
 };
@@ -212,7 +215,7 @@ export default function AngelEyesPage() {
           Seja para um BMW original, projetos em VW (como Golf, Jetta, Fusca e os clássicos Gol G4/G5), Honda Civic ou qualquer marca, nossa oficina entrega o acabamento puro que parece ter saído direto da engenharia da linha de montagem. O destino impiedoso para entusiastas que buscam o equilíbrio perfeito entre estética agressiva e confiabilidade técnica rigorosa na instalação de Angel Eyes (Halo Rings).
         </p>
         <Link 
-          href="/contato" 
+          href="/contato/" 
           className="group relative inline-flex items-center justify-center px-12 py-5 bg-transparent overflow-hidden border-2 border-white text-white hover:text-black hover:border-primary transition-colors duration-500 font-heading font-bold uppercase tracking-[0.2em] text-sm"
         >
           <span className="absolute inset-0 w-full h-full -translate-x-full bg-primary group-hover:translate-x-0 transition-transform duration-500 ease-in-out z-0"></span>

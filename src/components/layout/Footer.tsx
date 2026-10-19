@@ -41,47 +41,47 @@ export default function Footer() {
             <h3 className="text-xl font-heading font-bold text-white uppercase tracking-wider">Especialidades &amp; Parcerias</h3>
             <ul className="space-y-2.5 font-sans text-sm text-white/70">
               <li>
-                <Link href="/troca-de-lente-de-farol" className="hover:text-primary transition-colors flex items-center">
+                <Link href="/troca-de-lente-de-farol/" className="hover:text-primary transition-colors flex items-center">
                   <span className="text-primary mr-2">›</span> Troca de Lente &amp; Conserto de Farol
                 </Link>
               </li>
               <li>
-                <Link href="/estetica-automotiva" className="hover:text-primary transition-colors flex items-center">
+                <Link href="/estetica-automotiva/" className="hover:text-primary transition-colors flex items-center">
                   <span className="text-primary mr-2">›</span> Estética Automotiva &amp; Lavação
                 </Link>
               </li>
               <li>
-                <Link href="/vm-headlights" className="hover:text-primary transition-colors flex items-center">
+                <Link href="/vm-headlights/" className="hover:text-primary transition-colors flex items-center">
                   <span className="text-primary mr-2">›</span> Lâmpadas LED VM Headlights
                 </Link>
               </li>
               <li>
-                <Link href="/projetor-bi-led" className="hover:text-primary transition-colors flex items-center">
+                <Link href="/projetor-biled/" className="hover:text-primary transition-colors flex items-center">
                   <span className="text-primary mr-2">›</span> Projetores Bi-LED
                 </Link>
               </li>
               <li>
-                <Link href="/projetor-bi-led/pajero-full" className="hover:text-primary transition-colors flex items-center">
+                <Link href="/projetor-bi-led/pajero-full/" className="hover:text-primary transition-colors flex items-center">
                   <span className="text-primary mr-2">›</span> Solução Farol Pajero Full
                 </Link>
               </li>
               <li>
-                <Link href="/projetor-bi-led/palhoca" className="hover:text-primary transition-colors flex items-center">
+                <Link href="/projetor-bi-led/palhoca/" className="hover:text-primary transition-colors flex items-center">
                   <span className="text-primary mr-2">›</span> Retrofit em Palhoça - SC
                 </Link>
               </li>
               <li>
-                <Link href="/conserto-drl-amarelado/audi" className="hover:text-primary transition-colors flex items-center">
+                <Link href="/conserto-drl-amarelado/audi/" className="hover:text-primary transition-colors flex items-center">
                   <span className="text-primary mr-2">›</span> DRL Amarelado Audi (Q3, A3, A4, A5)
                 </Link>
               </li>
               <li>
-                <Link href="/conserto-drl-amarelado" className="hover:text-primary transition-colors flex items-center">
+                <Link href="/conserto-drl-amarelado/" className="hover:text-primary transition-colors flex items-center">
                   <span className="text-primary mr-2">›</span> Conserto de DRL Amarelado
                 </Link>
               </li>
               <li>
-                <Link href="/restauracao-de-farol" className="hover:text-primary transition-colors flex items-center">
+                <Link href="/restauracao-de-farol/" className="hover:text-primary transition-colors flex items-center">
                   <span className="text-primary mr-2">›</span> Restauração de Faróis
                 </Link>
               </li>

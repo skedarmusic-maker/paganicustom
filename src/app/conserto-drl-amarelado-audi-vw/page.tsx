@@ -3,6 +3,13 @@ import Image from 'next/image';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: 'https://paganicustomfloripa.com.br/conserto-drl-amarelado/',
+  },
+  robots: {
+    index: false,
+    follow: true,
+  },
   title: 'Conserto de DRL Amarelado Audi, VW e BMW | Pagani Custom Floripa',
   description: 'O DRL do seu Audi, VW ou BMW está amarelado ou fraco? Somos especialistas na recuperação e conserto de DRL de veículos premium em Florianópolis. Agende uma avaliação.',
   keywords: ['conserto drl amarelado', 'drl audi amarelado', 'drl vw amarelado', 'recuperacao drl bmw', 'drl fraco', 'iluminação automotiva florianopolis', 'pagani custom'],

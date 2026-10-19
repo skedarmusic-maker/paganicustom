@@ -3,6 +3,9 @@ import Link from 'next/link';
 import Image from 'next/image';
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: 'https://paganicustomfloripa.com.br/servicos/',
+  },
   title: 'Serviços & Especialidades | Pagani Custom Floripa',
   description: 'Conheça nosso catálogo completo de customização, iluminação e estética automotiva em Florianópolis. Bi-LED, Troca de Lentes, Vitrificação, Polimento, Higienização, Máscara Negra e DRL.',
 };
@@ -105,7 +108,7 @@ export default function ServicosPage() {
              <p className="text-lg text-white/80 font-light leading-relaxed mb-8 border-l border-white/20 pl-6 py-2">
               Líder em iluminação frontal e personalização ótica premium em Florianópolis. Cada projeto que entra em nosso galpão recebe tratamento individualizado com foco em vedação, alinhamento e estética superior.
             </p>
-             <Link href="/projetor-biled" className="inline-flex max-w-max items-center justify-center font-heading font-bold text-sm tracking-widest uppercase text-black bg-primary px-10 py-5 hover:bg-white transition-all duration-300 transform group-hover:-translate-y-1">
+             <Link href="/projetor-biled/" className="inline-flex max-w-max items-center justify-center font-heading font-bold text-sm tracking-widest uppercase text-black bg-primary px-10 py-5 hover:bg-white transition-all duration-300 transform group-hover:-translate-y-1">
                Ver Especialidade Completa
              </Link>
           </div>
@@ -166,7 +169,7 @@ export default function ServicosPage() {
             Referência em iluminação premium, retrofit ótico e estética automotiva em Florianópolis. Seu projeto executado com precisão e materiais de elite.
           </p>
           <div className="mt-8">
-            <Link href="/contato" className="inline-block text-primary hover:text-white uppercase tracking-widest text-sm font-bold border-b border-primary/30 pb-1 transition-colors font-heading">
+            <Link href="/contato/" className="inline-block text-primary hover:text-white uppercase tracking-widest text-sm font-bold border-b border-primary/30 pb-1 transition-colors font-heading">
               Solicitar Orçamento Agora
             </Link>
           </div>

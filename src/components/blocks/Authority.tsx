@@ -41,7 +41,7 @@ export default function Authority() {
             
             <div className="space-y-6 text-white/90 font-sans text-lg md:text-xl font-light">
               <p>
-                Localizados estrategicamente na <strong className="text-white font-semibold">Costeira do Pirajubaé</strong>, no coração de Florianópolis, a Pagani Custom é muito mais que uma oficina. Somos a referência que atende toda a região (São José, Palhoça e Biguaçu) quando o assunto é <Link href="/customizacao-automotiva" className="text-primary hover:underline font-medium">customização automotiva perto de você</Link> e Especialista em Faróis.
+                Localizados estrategicamente na <strong className="text-white font-semibold">Costeira do Pirajubaé</strong>, no coração de Florianópolis, a Pagani Custom é muito mais que uma oficina. Somos a referência que atende toda a região (São José, Palhoça e Biguaçu) quando o assunto é <Link href="/customizacao-automotiva/" className="text-primary hover:underline font-medium">customização automotiva perto de você</Link> e Especialista em Faróis.
               </p>
               <p>
                 Nascemos de uma obsessão inegociável por precisão técnica. Nosso laboratório foca na avaliação, polimento e restauração de faróis amarelados, aplicação de máscara negra e instalação de LEDs (incluindo lâmpadas H7) e DRLs que ditam a personalidade do seu veículo na rua.

@@ -3,6 +3,9 @@ import Image from 'next/image';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: 'https://paganicustomfloripa.com.br/sobre/',
+  },
   title: 'Sobre a Empresa | Pagani Custom Floripa',
   description: 'Há mais de 10 anos sendo referência em Floripa na customização automotiva premium: Bi-LED, faróis, estética e performance para carros e motos.',
 };
@@ -81,7 +84,7 @@ export default function SobrePage() {
               Expertise <br/><span className="text-primary">Premium</span>
             </h2>
             <p className="text-xl text-white/90 font-light leading-relaxed mb-8">
-              Somos especialistas em <Link href="/customizacao-automotiva" className="text-primary hover:underline font-semibold">customização automotiva perto de você</Link> na região metropolitana de Florianópolis.
+              Somos especialistas em <Link href="/customizacao-automotiva/" className="text-primary hover:underline font-semibold">customização automotiva perto de você</Link> na região metropolitana de Florianópolis.
             </p>
             <p className="text-lg text-white/80 font-light leading-relaxed mb-8 border-l border-white/20 pl-6 py-2">
               Líder em iluminação frontal e personalização ótica premium em Florianópolis. Cada projeto que entra em nosso galpão recebe tratamento individualizado com foco em vedação, alinhamento e estética superior.
@@ -134,7 +137,7 @@ export default function SobrePage() {
       <section className="py-24 px-4 sm:px-6 lg:px-12 bg-[#020202] text-center">
         <h2 className="text-2xl font-bold uppercase tracking-widest text-white mb-8">Faça Parte Dessa História</h2>
         <Link 
-          href="/contato" 
+          href="/contato/" 
           className="group relative inline-flex items-center justify-center px-12 py-5 bg-transparent overflow-hidden border-2 border-primary text-primary hover:text-black transition-colors duration-500 font-heading font-bold uppercase tracking-[0.2em] text-sm shadow-[0_0_20px_rgba(245,231,32,0.1)] hover:shadow-[0_0_40px_rgba(245,231,32,0.5)]"
         >
           <span className="absolute inset-0 w-full h-full -translate-x-full bg-primary group-hover:translate-x-0 transition-transform duration-500 ease-in-out z-0"></span>

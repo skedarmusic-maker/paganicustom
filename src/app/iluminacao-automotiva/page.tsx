@@ -2,12 +2,15 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: 'https://paganicustomfloripa.com.br/iluminacao-automotiva/',
+  },
   title: "Iluminação Automotiva de Elite em Florianópolis | Pagani Custom",
   description: "Descubra a arte da iluminação automotiva de precisão na Pagani Custom Floripa. Projetores Bi-LED, customização ótica e restauração de faróis com padrão de fábrica.",
   openGraph: {
     title: "Iluminação Automotiva de Elite | Pagani Custom Floripa",
     description: "Eleve o padrão de segurança e estética do seu veículo com quem é autoridade no mercado premium de iluminação automotiva.",
-    url: "https://paganicustom.com.br/iluminacao-automotiva", // Assuming this will be the final URL
+    url: "https://paganicustomfloripa.com.br/iluminacao-automotiva/", // Assuming this will be the final URL
   },
 };
 

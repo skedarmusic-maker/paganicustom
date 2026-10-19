@@ -283,7 +283,7 @@ export default function ProjetorBiLEDUpgradePage() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4 text-left">
             <Link 
-              href="/projetor-bi-led/pajero-full" 
+              href="/projetor-bi-led/pajero-full/" 
               className="bg-black/60 border border-white/10 p-6 rounded-xl hover:border-primary transition-all group"
             >
               <span className="text-primary text-xs font-bold uppercase tracking-wider block mb-2">SUV &amp; Off-Road</span>
@@ -292,7 +292,7 @@ export default function ProjetorBiLEDUpgradePage() {
             </Link>
 
             <Link 
-              href="/vm-headlights" 
+              href="/vm-headlights/" 
               className="bg-black/60 border border-white/10 p-6 rounded-xl hover:border-primary transition-all group"
             >
               <span className="text-primary text-xs font-bold uppercase tracking-wider block mb-2">Revenda Oficial</span>
@@ -301,7 +301,7 @@ export default function ProjetorBiLEDUpgradePage() {
             </Link>
 
             <Link 
-              href="/conserto-drl-amarelado" 
+              href="/conserto-drl-amarelado/" 
               className="bg-black/60 border border-white/10 p-6 rounded-xl hover:border-primary transition-all group"
             >
               <span className="text-primary text-xs font-bold uppercase tracking-wider block mb-2">Linha Premium</span>
