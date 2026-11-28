@@ -85,6 +85,21 @@ export default function Footer() {
                   <span className="text-primary mr-2">›</span> Restauração de Faróis
                 </Link>
               </li>
+              <li>
+                <Link href="/infiltracao-de-farol/" className="hover:text-primary transition-colors flex items-center">
+                  <span className="text-primary mr-2">›</span> Conserto de Infiltração em Farol
+                </Link>
+              </li>
+              <li>
+                <Link href="/projetor-bi-led/outlander/" className="hover:text-primary transition-colors flex items-center">
+                  <span className="text-primary mr-2">›</span> Projetor Bi-LED Mitsubishi Outlander
+                </Link>
+              </li>
+              <li>
+                <Link href="/gravacao-de-chassi-nos-vidros/" className="hover:text-primary transition-colors flex items-center">
+                  <span className="text-primary mr-2">›</span> Gravação de Chassi nos Vidros (Tekmark)
+                </Link>
+              </li>
             </ul>
           </div>
 

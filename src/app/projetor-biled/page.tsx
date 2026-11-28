@@ -281,7 +281,7 @@ export default function ProjetorBiLEDUpgradePage() {
             Procurando a solução para modelos específicos ou Lâmpadas LED de Alta Performance?
           </h3>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4 text-left">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 pt-4 text-left">
             <Link 
               href="/projetor-bi-led/pajero-full/" 
               className="bg-black/60 border border-white/10 p-6 rounded-xl hover:border-primary transition-all group"
@@ -289,6 +289,15 @@ export default function ProjetorBiLEDUpgradePage() {
               <span className="text-primary text-xs font-bold uppercase tracking-wider block mb-2">SUV &amp; Off-Road</span>
               <h4 className="text-lg font-bold text-white uppercase group-hover:text-primary transition-colors">Farol Fraco Pajero Full →</h4>
               <p className="text-xs text-white/60 mt-2 font-light">Solução definitiva para o projetor original queimado por dentro da Pajero Full.</p>
+            </Link>
+
+            <Link 
+              href="/projetor-bi-led/outlander/" 
+              className="bg-black/60 border border-white/10 p-6 rounded-xl hover:border-primary transition-all group"
+            >
+              <span className="text-primary text-xs font-bold uppercase tracking-wider block mb-2">Linha Mitsubishi</span>
+              <h4 className="text-lg font-bold text-white uppercase group-hover:text-primary transition-colors">Farol Fraco Outlander →</h4>
+              <p className="text-xs text-white/60 mt-2 font-light">Retrofit com Projetor Bi-LED de alto alcance para Mitsubishi Outlander.</p>
             </Link>
 
             <Link 

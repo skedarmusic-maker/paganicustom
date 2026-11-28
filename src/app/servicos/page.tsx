@@ -15,55 +15,73 @@ export default function ServicosPage() {
     {
       title: "Troca de Lente & Conserto de Farol",
       desc: "Substituição de lentes trincadas e craqueladas por novas em policarbonato, solda plástica de carcaça e vedação contra infiltração.",
-      link: "/troca-de-lente-de-farol",
+      link: "/troca-de-lente-de-farol/",
       image: "/images/rest farol/restauracao de farol2.jpeg"
     },
     {
       title: "Estética Automotiva & Lavação",
       desc: "Limpeza premium detalhada (R$ 200), Polimento comercial, Higienização com Ozônio e Vitrificação de pintura VX45.",
-      link: "/estetica-automotiva",
+      link: "/estetica-automotiva/",
       image: "/images/Lavagem/res/WhatsApp Image 2026-08-22 at 17.48.03.jpeg"
     },
     {
       title: "Lâmpadas LED VM Headlights",
       desc: "Revenda exclusiva oficial em Florianópolis. Linhas Platinum (Entrada R$ 300), Ultra (Plug & Play), Gold e Quantum com lúmens reais e até 2 anos de garantia.",
-      link: "/vm-headlights",
+      link: "/vm-headlights/",
       image: "/images/LED PARCEIROS PAGINA/WhatsApp Image 2026-08-03 at 10.38.14.jpeg"
     },
     {
       title: "Proteção de Farol",
       desc: "Aplicação de película PPF premium para proteção absoluta contra impactos de pedras, riscos e amarelecimento precoce.",
-      link: "/protecao-de-farol",
+      link: "/protecao-de-farol/",
       image: "/images/rest farol/restauracao de farol2.jpeg"
     },
     {
       title: "Restauração de Faróis",
       desc: "Devolução da transparência original do policarbonato com vapor de polímero e proteção UV de longa duração.",
-      link: "/restauracao-de-farol",
+      link: "/restauracao-de-farol/",
       image: "/images/rest farol/restauracao de farol.jpeg"
     },
     {
       title: "Máscara Negra",
       desc: "Pintura interna das molduras do farol (Black Piano ou Fosco) para um visual agressivo e esportivo.",
-      link: "/mascara-negra",
+      link: "/mascara-negra/",
       image: "/images/mascaranegra/mascaranegra.jpeg"
     },
     {
       title: "Instalação de DRL",
       desc: "Luz de rodagem diurna em LED com seta sequencial/Dual Color. Mais segurança diurna e estética Premium.",
-      link: "/instalacao-de-drl",
+      link: "/instalacao-de-drl/",
       image: "/images/drl.jpeg"
     },
     {
       title: "Angel Eyes (Halo)",
       desc: "Anéis luminosos de LED Crystal/RGB inspirados nas montadoras alemãs para uma assinatura luminosa exclusiva.",
-      link: "/angel-eyes",
+      link: "/angel-eyes/",
       image: "/images/angels.jpg"
+    },
+    {
+      title: "Gravação de Chassi nos Vidros (Tekmark)",
+      desc: "Gravação química padrão de fábrica (R$ 50 por vidro) com película Tektape. Ideal pós-troca de para-brisa e aprovação em vistoria.",
+      link: "/gravacao-de-chassi-nos-vidros/",
+      image: "/images/gravacao-chassi/gravacao-chassi-ferrari-tekmark.jpg"
+    },
+    {
+      title: "Conserto de Infiltração em Farol",
+      desc: "Abertura técnica, limpeza interna e vedação definitiva contra água e umidade para salvar módulos de LED e o cromo original.",
+      link: "/infiltracao-de-farol/",
+      image: "/images/infiltracao-farol/bmw-f30-infiltracao-antes-depois.jpg"
+    },
+    {
+      title: "Projetor Bi-LED Mitsubishi Outlander",
+      desc: "Solução definitiva para o projetor original queimado da Outlander. Linha de corte cirúrgica, alcance noturno real e vedação OEM.",
+      link: "/projetor-bi-led/outlander/",
+      image: "/images/outlander-biled/outlander-v6-frente-oficina.jpg"
     },
     {
       title: "Conserto de DRL Amarelado",
       desc: "Recuperação especializada do DRL de Audi, VW, BMW e outros. Substituição de chips de LED e condutor acrílico.",
-      link: "/conserto-drl-amarelado",
+      link: "/conserto-drl-amarelado/",
       image: "/images/drl.jpeg"
     }
   ];

@@ -25,6 +25,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/projetor-biled",
     "/projetor-bi-led/pajero-full",
     "/projetor-bi-led/palhoca",
+    "/gravacao-de-chassi-nos-vidros",
+    "/infiltracao-de-farol",
+    "/projetor-bi-led/outlander",
     "/vm-headlights",
   ];
 
